@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Computer Engineering Student</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Portfolio</a>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Hi, I'm <span class="highlight">Saurabh Shinde</span></h1>
+      <p class="hero-desc">Computer Engineering Student & Full-Stack Developer from Nashik, building web apps with Java,Python,and MySQL.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+<!-- About -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Early-career developer passionate about full-stack web development. Building modern responsive websites and portfolio projects with clean, professional design.</p>  
+        <p>Skilled in HTML5, CSS3 (Grid/Flexbox), JavaScript, Python, MySQL, and PHP. Experienced with Git/GitHub version control and VS Code development environment.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <h3>5+</h3>
+          <p>Projects</p>
+        </div>
+        <div class="stat">
+          <h3>2+</h3>
+          <p>Deployed Apps</p>
+        </div>
+        <div class="stat">
+          <h3>HTML/CSS/JS</h3>
+          <p>Frontend Expert</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+ <!-- Skills -->
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>Languages</h3>
+        <ul>
+          <li>Java (OOP)</li>
+          <li>Python</li>
+          <li>C, C++</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <ul>
+            <li>React.js</li>
+            <li>Angular</li>
+            <li>HTML5, CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+        </ul>
+        </div>
+
+      <div class="skill-category">
+        <h3>Backend & Tools</h3>
+        <ul>
+          <li>PHP</li>
+          <li>Git/GitHub</li>
+          <li>VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Projects -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive portfolio built with HTML5, CSS3 Grid/Flexbox, and Vanilla JavaScript. Features smooth scrolling, mobile hamburger menu, contact form, and scroll animations.</p>
+        <div class="project-links">
+          <a href="https://github.com/Shindes6642/portfolio-website" target="_blank">Code</a>
+          <a href="[Your Live URL]" target="_blank">Live</a>
+        </div>
+      </div>
+      <!-- Add more projects here as needed -->
+      <div class="project-placeholder">
+        <h3>Coming Soon</h3>
+        <p>More exciting projects in development...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form" id="contactForm">
+         <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><strong>Email:</strong> saurabhshinde0418@gmail.com</p>
+        <p><strong>Location:</strong> Nashik, Maharashtra</p>
+        <p><strong>LinkedIn:</strong> linkedin.com/in/saurabhshinde6642/</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
